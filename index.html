@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Derek | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav id="nav" class="nav">
+        <div class="nav-brand">derek</div>
+        <button class="hamburger" aria-label="Menu">☰</button>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#game">Game</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="hero" class="section bg-alt hero">
+        <div class="container">
+            <h1>derek</h1>
+            <p class="tagline">love english</p>
+            <p class="bio">I'm a Form 5 student passionate about languages and STEM. I love combining analytical thinking with clear communication, and I'm aspiring to build a career in the finance industry.</p>
+            <div class="cta-group">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section about reveal">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>Ever since I started my academic journey, I've found joy in mastering both the logic of sciences and the nuance of the English language. I believe that true innovation happens at the intersection of different disciplines.</p>
+        </div>
+    </section>
+
+    <section id="highlights" class="section bg-alt highlights reveal">
+        <div class="container grid-4">
+            <div class="highlight-card"><h3>Grade</h3><p>中五 (Form 5)</p></div>
+            <div class="highlight-card"><h3>Language</h3><p>English</p></div>
+            <div class="highlight-card"><h3>Subjects</h3><p>Mathematics, P.E.</p></div>
+            <div class="highlight-card"><h3>Dream Job</h3><p>Finance</p></div>
+        </div>
+    </section>
+
+    <section id="achievements" class="section achievements reveal">
+        <div class="container">
+            <h2>Achievements</h2>
+            <div class="timeline">
+                <div class="timeline-item"><div class="badge">1st</div><p>全港中學生科學比賽 第一名</p></div>
+                <div class="timeline-item"><div class="badge">1st</div><p>Music Festival Violin Number One</p></div>
+                <div class="timeline-item"><div class="badge">Capt</div><p>學校辯論隊隊長</p></div>
+                <div class="timeline-item"><div class="badge">Merit</div><p>地區編程比賽 優異獎</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section bg-alt projects reveal">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="bento-grid">
+                <div class="bento-card large">
+                    <h3>Financial Data Analyzer</h3>
+                    <p>A Python script to track basic stock movements.</p>
+                    <span class="tag">Python</span>
+                </div>
+                <div class="bento-card">
+                    <h3>English Debate Prep App</h3>
+                    <p>Web tool for organizing debate cases.</p>
+                    <span class="tag">HTML/CSS</span>
+                </div>
+                <div class="bento-card">
+                    <h3>Science Fair Model</h3>
+                    <p>Winning project on renewable energy.</p>
+                    <span class="tag">STEM</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="activities" class="section activities reveal">
+        <div class="container">
+            <h2>Activities</h2>
+            <ul class="activity-list">
+                <li>Music Lesson</li>
+                <li>Long Run</li>
+                <li>Long Jump</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="skills" class="section bg-alt skills reveal">
+        <div class="container">
+            <h2>Skills & Tools</h2>
+            <div class="tags-container">
+                <span class="tag">Python</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">HTML/CSS</span>
+                <span class="tag">English Communication</span>
+                <span class="tag">Leadership</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="game" class="section game reveal">
+        <div class="container">
+            <h2>Space Memory Match</h2>
+            <p>Find all pairs within 20 moves!</p>
+            <div class="game-status">
+                <span>Moves: <span id="moves-count">0</span>/20</span>
+                <button id="reset-btn" class="btn btn-secondary">Restart</button>
+            </div>
+            <div id="game-message" class="game-message"></div>
+            <div id="game-grid" class="game-grid"></div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section bg-alt gallery reveal">
+        <div class="container">
+            <h2>Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">Code Snippet</div>
+                <div class="gallery-item">Violin Performance</div>
+                <div class="gallery-item">Debate Stage</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact reveal">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>I'm always open to discussing tech, finance, or languages!</p>
+            <div class="contact-card">
+                <p>Email: <strong>hello@derek-portfolio.com</strong></p>
+                <a href="#" class="btn btn-primary" id="download-cv">Download Portfolio PDF</a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer" class="footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> derek. love english.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="nav.js"></script>
+    <script src="hero.js"></script>
+    <script src="about.js"></script>
+    <script src="achievements.js"></script>
+    <script src="projects.js"></script>
+    <script src="activities.js"></script>
+    <script src="skills.js"></script>
+    <script src="gallery.js"></script>
+    <script src="game.js"></script>
+    <script src="contact.js"></script>
+    <script src="footer.js"></script>
+</body>
+</html>
